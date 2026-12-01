@@ -26,7 +26,7 @@
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.6",
     "jest": "^30.4.2",
-    "storybook": "^10.1.11",
+    "storybook": "^10.6.9",
     "tailwindcss": "^4.1.18",
     "ts-jest": "^29.4.11",
     "tsx": "^4.22.4",
